@@ -1,0 +1,19 @@
+# SQLite DB Files
+securepay.db
+securepay.db-journal
+
+# Python Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# OS generated
+.DS_Store
+Thumbs.db
